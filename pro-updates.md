@@ -2,6 +2,7 @@
 
 <!-- Website Banner -->
 ### <a href="#top"><img src="/assets/images/dmr_launcher_icon_purple_small.png" alt="DMR Launcher Logo" width="17" height="16" style="vertical-align: middle; margin: -5px 5px 0 0;"></a> 254
+3 Dec 2026, 11:36
 + Back up & Restore fix
 + Display renamed Uncategorised category in the settings.
 + Disable burn-in protection by default.
@@ -9,6 +10,7 @@
 
 
 ### <a href="#top"><img src="/assets/images/dmr_launcher_icon_purple_small.png" alt="DMR Launcher Logo" width="17" height="16" style="vertical-align: middle; margin: -5px 5px 0 0;"></a> 252
+19 Nov 2026, 15:10
 + Added App Drawer support for applications with multiple launcher activities
 + Improve dock icon caching to support component-specific identifiers
 + Secure broadcast receiver registration
