@@ -1,9 +1,10 @@
 ## <a href="#top"><img src="/assets/images/dmr_launcher_icon_purple_small.png" alt="DMR Launcher Logo" width="23" height="21" style="vertical-align: middle; margin: -5px 5px 0 0;"></a> DMR Launcher Pro Builds
 
 <!-- Website Banner -->
-### <a href="#top"><img src="/assets/images/dmr_launcher_icon_purple_small.png" alt="DMR Launcher Logo" width="17" height="16" style="vertical-align: middle; margin: -5px 5px 0 0;"></a> 255
+### <a href="#top"><img src="/assets/images/dmr_launcher_icon_purple_small.png" alt="DMR Launcher Logo" width="17" height="16" style="vertical-align: middle; margin: -5px 5px 0 0;"></a> 256
 4 Dec 2026, 16:04
 + Fully customise your theme colours with the new DMR Colour Creator!
++ Dock Folder improvements (especially in landscape!)
 + Back up & Restore fix
 + Display renamed Uncategorised category in the settings.
 + Disable burn-in protection by default.
