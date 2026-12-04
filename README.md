@@ -42,12 +42,12 @@ DMR Launcher Pro contains no advertisements.
 
 **Speed without compromise!** Experience a launcher that prioritises your time and your device's performance. DMR Launcher provides a highly responsive interface where you can customize the animations to suit your taste or turn them off entirely for an ultra-fast, no-nonsense experience. It’s simple, it’s fast, and it’s designed to work perfectly with your lifestyle.<br/>
 
-<!-- Blank line here -->
+<!-- Blank line here 
 ## <a href="#top"><img src="/assets/images/dmr_launcher_icon_purple_small.png" alt="DMR Launcher Logo" width="23" height="21" style="vertical-align: middle; margin: -5px 5px 0 0;"></a> To-Do List
 
 1. Investigate further Screen Reader & Accessibility options.
 2. Widget overhaul (multiple widgets, multiple pages of widgets).
-<!-- Blank line here -->
+ Blank line here -->
 
 ## <a href="#top"><img src="/assets/images/dmr_launcher_icon_purple_small.png" alt="DMR Launcher Logo" width="23" height="21" style="vertical-align: middle; margin: -5px 5px 0 0;"></a> Design Decisions
 1. Fundamentally, this launcher reflects how I like to setup my phone with configuration options available to setup the launcher in several other ways. My preferences are:
