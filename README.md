@@ -7,10 +7,12 @@ DMR Launcher is a solo effort from someone who wants more functionality availabl
 DMR Launcher is built for people who want to efficiently navigate their android experience, packed with useful features and theme options.
 <!-- Blank line here -->
 
-## <a href="#top"><img src="/assets/images/dmr_launcher_icon_purple_small.png" alt="DMR Launcher Logo" width="23" height="21" style="vertical-align: middle; margin: -5px 5px 0 0;"></a> DMR Launcher vs DMR Launcher Pro?
-All features are available in both apps however I update and test the Pro app first.<br/>
-DMR Launcher contains Google Admob advertisements in the App Drawer, Search screen, and Settings screen.<br/>
-DMR Launcher Pro contains no advertisements.
+## <a href="#top"><img src="/assets/images/dmr_launcher_icon_purple_small.png" alt="DMR Launcher Logo" width="23" height="21" style="vertical-align: middle; margin: -5px 5px 0 0;"></a> DMR Launcher vs DMR Launcher Pro vs DMR Launcher OSS?
+All features will be available in all apps however I update and test the OSS app first.<br/>
+DMR Launcher OSS is available open source on [Github](https://github.com/dmrdev727/dmr-launcher-oss/releases) (submitted to F-Droid also)<br/>
+All dependencies in DMR Launcher OSS are open source.<br/>
+DMR Launcher Pro is released as a paid app on [Google Play](https://play.google.com/store/apps/details?id=io.github.dmrdev727.dmrlauncher). Alignment to the open-source build is ongoing.<br/>
+DMR Launcher is released as a free app on [Google Play](https://play.google.com/store/apps/details?id=io.github.dmrdev727.dmrlauncher.free) and contains Google Admob advertisements in the App Drawer, Search screen, and Settings screen.<br/>
 
 <!-- Blank line here -->
 
