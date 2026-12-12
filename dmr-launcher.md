@@ -90,7 +90,7 @@ We may update this Policy to reflect changes to the app or applicable laws. We w
 If you have questions about this Policy or privacy practices, contact us:
 
 - Email: dmrdev727@gmail.com
-- Website: https://dmrdev727.github.io/
+- Website: [https://dmrdev727.github.io/](https://dmrdev727.github.io/)
 - Address: Ashley Lodge, Frescade Crescent, Basingstoke, RG21 3NE
 - Country/Region: United Kingdom
 
