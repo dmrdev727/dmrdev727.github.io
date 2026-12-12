@@ -7,7 +7,7 @@ DMR Launcher is a solo effort from someone who wants more functionality availabl
 DMR Launcher is built for people who want to efficiently navigate their Android experience, packed with useful features and theme options.
 <!-- Blank line here -->
 
-## <a href="#top"><img src="/assets/images/dmr_launcher_icon_purple_small.png" alt="DMR Launcher Logo" width="23" height="21" style="vertical-align: middle; margin: -5px 5px 0 0;"></a> DMR Launcher vs DMR Launcher Pro vs DMR Launcher OSS?
+## <a href="#top"><img src="/assets/images/dmr_launcher_icon_purple_small.png" alt="DMR Launcher Logo" width="23" height="21" style="vertical-align: middle; margin: -5px 5px 0 0;"></a> DMR Launcher OSS vs DMR Launcher Pro vs DMR Launcher?
 All features will be available in all apps however I update and test the OSS app first.<br/>
 DMR Launcher OSS is available open source on [Github](https://github.com/dmrdev727/dmr-launcher-oss/releases) (submitted to F-Droid also)<br/>
 All dependencies in DMR Launcher OSS are open source.<br/>
